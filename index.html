@@ -912,6 +912,14 @@ html[data-theme="dark"] .shop.photo-sec .item{background:rgba(255,255,255,.06)!i
 .shop.photo-sec .sec-bg::after{background:linear-gradient(180deg,rgba(243,223,224,.5) 0%,rgba(243,223,224,.58) 60%,rgba(243,223,224,.8) 100%)!important}
 .sec-bg,.vb-bg{overflow:hidden!important}
 .photo-sec,.svc-sec{overflow:hidden!important}
+@media (min-width:861px){.statement p{font-size:clamp(48px,5.2vw,89px)!important;max-width:21ch!important;line-height:1.14!important}}
+.statement br.dk{display:none}
+@media (min-width:861px){
+  .statement br.dk{display:inline}
+  .statement p{font-size:clamp(44px,4.5vw,80px)!important;max-width:none!important}
+  .hero-bg{width:50%!important}
+  .hero-bg::after{background:linear-gradient(90deg,#F3DFE0 0%,rgba(243,223,224,.9) 8%,rgba(243,223,224,.66) 18%,rgba(243,223,224,.4) 28%,rgba(243,223,224,.18) 38%,rgba(243,223,224,.05) 46%,rgba(243,223,224,0) 52%),linear-gradient(180deg,rgba(243,223,224,.45) 0,rgba(243,223,224,0) 120px)!important}
+}
 /* irrigation carousel */
 .carousel{position:relative;aspect-ratio:1;max-width:100%;overflow:hidden;border-radius:4px;background:var(--paper);touch-action:pan-y}
 .carousel .ctrack{display:flex;height:100%;transition:transform .7s cubic-bezier(.4,0,.2,1)}
@@ -982,7 +990,7 @@ html.js .chip[data-reveal],html.js .avatar[data-reveal]{transform:scale(.92);tra
   <!-- STATEMENT -->
   <div class="statement">
     <div class="wrap">
-      <p>We plant <span class="ph chip filled" data-slot="chip-1" title="Click to add a photo"><svg viewBox="0 0 360 626" aria-hidden="true"><use href="#ff-mark"/></svg><img src="images/farmer-fay-photo.jpg" alt="" loading="lazy" decoding="async"></span> healthy seeds, build <span class="ph chip filled" data-slot="chip-2" title="Click to add a photo"><svg viewBox="0 0 360 626" aria-hidden="true"><use href="#ff-mark"/></svg><img src="images/farmer-fay-photo-2.jpg" alt="" loading="lazy" decoding="async"></span> smart greenhouses and grow <em>confident</em> farmers <span class="ph chip filled" data-slot="chip-3" title="Click to add a photo"><svg viewBox="0 0 360 626" aria-hidden="true"><use href="#ff-mark"/></svg><img src="images/farmer-fay-photo-3.jpg" alt="" loading="lazy" decoding="async"></span> across Nigeria.</p>
+      <p>We plant <span class="ph chip filled" data-slot="chip-1" title="Click to add a photo"><svg viewBox="0 0 360 626" aria-hidden="true"><use href="#ff-mark"/></svg><img src="images/farmer-fay-photo.jpg" alt="" loading="lazy" decoding="async"></span> healthy seeds,<br class="dk"> build smart greenhouses<br class="dk"> <span class="ph chip filled" data-slot="chip-2" title="Click to add a photo"><svg viewBox="0 0 360 626" aria-hidden="true"><use href="#ff-mark"/></svg><img src="images/farmer-fay-photo-2.jpg" alt="" loading="lazy" decoding="async"></span> and grow <em>confident</em> farmers<br class="dk"> across Nigeria. <span class="ph chip filled" data-slot="chip-3" title="Click to add a photo"><svg viewBox="0 0 360 626" aria-hidden="true"><use href="#ff-mark"/></svg><img src="images/farmer-fay-photo-3.jpg" alt="" loading="lazy" decoding="async"></span></p>
     </div>
   </div>
 
